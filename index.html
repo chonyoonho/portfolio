@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI 활용·업무 자동화를 다루는 크리에이터 Yoonho의 포트폴리오" />
+  <title>Yoonho | 포트폴리오</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="주 메뉴">
+      <a href="#hero" class="logo">Yoonho<span>.dev</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="다크 모드 전환">🌙</button>
+        <button type="button" id="hamburger" class="icon-btn hamburger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">안녕하세요 👋</p>
+        <h1>저는 <span id="typing" class="typing" aria-live="off"></span><span class="cursor" aria-hidden="true">|</span></h1>
+        <p class="hero-desc">AI 기술과 업무 자동화를 쉽게 풀어내는 유튜브 크리에이터입니다.<br />복잡한 도구를 "바로 써먹을 수 있는 방법"으로 바꿉니다.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+          <a href="#contact" class="btn btn-outline">문의하기</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid fade-in">
+        <img src="images/profile.svg" alt="Yoonho의 프로필 일러스트: 밝은 파란색 배경 위의 사람 실루엣" class="about-img" width="320" height="320" />
+        <article class="about-text">
+          <h2 class="section-title">About</h2>
+          <p>AI 기술과 업무 자동화를 주제로 유튜브 콘텐츠를 만들고 있습니다. 어려운 용어는 초보자도 이해할 수 있게 풀고, 기능 나열이 아닌 <strong>실제 업무 활용 사례</strong>를 중심으로 설명합니다.</p>
+          <p>이번 포트폴리오는 순수 HTML·CSS·JavaScript로 만들며 DOM, 이벤트, 비동기 처리의 기본기를 다졌습니다.</p>
+          <ul class="about-facts">
+            <li><strong>관심사</strong> AI 도구, 업무 자동화</li>
+            <li><strong>활동</strong> 유튜브 콘텐츠 제작</li>
+            <li><strong>목표</strong> React 학습을 위한 JS 기초 다지기</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title center fade-in">Skills</h2>
+        <ul class="skills-list" id="skills-list"></ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title center fade-in">Projects</h2>
+        <p class="section-sub center fade-in">GitHub API로 불러온 저의 공개 저장소입니다.</p>
+        <div class="filters" id="filters" role="group" aria-label="언어별 필터"></div>
+        <div id="projects-status" class="status" role="status" aria-live="polite"></div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-wrap">
+        <h2 class="section-title center fade-in">Contact</h2>
+        <form id="contact-form" class="form fade-in" novalidate>
+          <div class="form-group">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="홍길동" />
+            <p class="error-msg" id="name-error" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" />
+            <p class="error-msg" id="email-error" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" placeholder="문의 내용을 입력해 주세요 (10자 이상)"></textarea>
+            <p class="error-msg" id="message-error" role="alert"></p>
+          </div>
+          <button type="submit" class="btn btn-primary">보내기</button>
+          <p class="form-success" id="form-success" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Yoonho. All rights reserved.</p>
+      <ul class="social">
+        <li><a href="https://github.com/chonyoonho" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        <li><a href="mailto:hello@example.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button type="button" id="scroll-top" class="scroll-top" aria-label="맨 위로 이동">↑</button>
+</body>
+</html>
